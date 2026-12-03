@@ -1,0 +1,31 @@
+[data-theme="alacarte"] {
+  --bg-canvas: #f8faf9;
+  --bg-surface: #ffffff;
+  --bg-subtle: #eff5f2;
+
+  --text-primary: #09090b;
+  --text-secondary: #4b5563;
+  --text-muted: #6b7280;
+
+  --border-subtle: #dce6e1;
+  --border-strong: #bfd1c8;
+
+  --accent-primary: #065f46;
+  --accent-foreground: #ffffff;
+}
+
+:is(.dark[data-theme="alacarte"], .dark [data-theme="alacarte"]) {
+  --bg-canvas: #080c0a;
+  --bg-surface: #0f1613;
+  --bg-subtle: #16211c;
+
+  --text-primary: #fafafa;
+  --text-secondary: #9ca3af;
+  --text-muted: #6b7280;
+
+  --border-subtle: #22332b;
+  --border-strong: #334d41;
+
+  --accent-primary: #10b981;
+  --accent-foreground: #052e16;
+}

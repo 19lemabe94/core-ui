@@ -1,0 +1,31 @@
+[data-theme="komanda"] {
+  --bg-canvas: #faf8f8;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f4f0f1;
+
+  --text-primary: #09090b;
+  --text-secondary: #52525b;
+  --text-muted: #71717a;
+
+  --border-subtle: #e7e0e2;
+  --border-strong: #d1c4c8;
+
+  --accent-primary: #880d2b;
+  --accent-foreground: #ffffff;
+}
+
+:is(.dark[data-theme="komanda"], .dark [data-theme="komanda"]) {
+  --bg-canvas: #0c090a;
+  --bg-surface: #151012;
+  --bg-subtle: #1f171a;
+
+  --text-primary: #fafafa;
+  --text-secondary: #a1a1aa;
+  --text-muted: #71717a;
+
+  --border-subtle: #2e2226;
+  --border-strong: #463339;
+
+  --accent-primary: #be123c;
+  --accent-foreground: #ffffff;
+}

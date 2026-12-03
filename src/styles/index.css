@@ -1,2 +1,5 @@
 @import "./tokens.css";
 @import "./typography.css";
+@import "./themes/komanda.css";
+@import "./themes/alacarte.css";
+@import "./themes/cobalt.css";
