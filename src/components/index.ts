@@ -17,3 +17,4 @@ export {
   TableHead,
   TableCell,
 } from "./table";
+export { ThemeSwitcher, type ThemeSwitcherProps } from "./themes-witcher";
